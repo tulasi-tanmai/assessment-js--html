@@ -1,0 +1,11 @@
+<p>parent works!</p>
+<button (click)="changeTitle()"></button>
+<h3>{{parentTitle}}</h3>
+<button (click)="removeChild=!removeChild">Toggle Child</button>                                          
+<div *ngIf="removeChild">
+  <app-lifecycle-demo [title]="parentTitle"></app-lifecycle-demo>
+</div>
+<p>parent works!</p>
+<button (click)="changeTitle()">Change Title</button>
+    
+<h3>{{parentTitle}}</h3>

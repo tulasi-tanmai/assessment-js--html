@@ -1,0 +1,17 @@
+<div class="app-container">
+  <header>
+    <h1>{{ title }}</h1>
+  </header>
+
+  <main class="main-grid">
+    <section class="left">
+      <!-- listen to custom event courseSelected -->
+      <app-course-list (courseSelected)="onCourseSelected($event)"></app-course-list>
+    </section>
+
+    <section class="right">
+      <!-- pass selectedCourse to the detail component -->
+      <app-course-detail [course]="selectedCourse"></app-course-detail>
+    </section>
+  </main>
+</div>

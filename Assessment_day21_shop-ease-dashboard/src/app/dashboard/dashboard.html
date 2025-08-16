@@ -1,0 +1,22 @@
+
+<div class="dashboard">
+  <div class="product-grid">
+    <div class="product-card" *ngFor="let product of products" (click)="selectProduct(product)">
+      
+      <h3>{{ product.name }}</h3>
+      <p class="price">₹{{ product.price }}</p>
+    </div>
+  </div>
+
+  <div *ngIf="selectedProduct" class="details-section">
+    <app-product-details
+      [product]="selectedProduct"
+      (feedbackEvent)="receiveFeedback($event)">
+    </app-product-details>
+  </div>
+
+  <div *ngIf="feedbackMessage" class="feedback-box">
+    <h3>Customer Feedback</h3>
+    <p>{{ feedbackMessage }}</p>
+  </div>
+</div>

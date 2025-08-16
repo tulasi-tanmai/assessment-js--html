@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fetch API Project</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="header">
+    <h1>🌐 Fetch API Dashboard</h1>
+    <div id="clock" class="clock"></div>
+  </header>
+
+  <main class="main-container">
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden"></div>
+
+    <!-- Employee Data Section -->
+    <section class="card">
+      <h2>📊 Employee Directory</h2>
+      <p>Use the search bar to find employees</p>
+      <input type="text" id="searchInput" placeholder="Search by name..." />
+      <button id="fetchEmployees">Load Employees</button>
+      <div id="employeeList" class="data-list"></div>
+    </section>
+
+    <!-- Random User Section -->
+    <section class="card">
+      <h2>🎲 Random User Generator</h2>
+      <button id="generateUser">Generate Random User</button>
+      <div id="loader" class="loader hidden"></div>
+      <div id="userDisplay" class="user-info"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>🚀 Built with HTML, CSS, JS | Tanmai's Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

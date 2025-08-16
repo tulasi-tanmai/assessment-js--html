@@ -1,0 +1,12 @@
+p{
+    font-style: italic;
+    color:rgb(231, 132, 28)
+}
+.hello{
+    
+    background-color: aqua;
+    
+}
+.hello p{
+    color:black;
+}

@@ -1,0 +1,32 @@
+.product-card {
+  border: 1px solid #ddd;
+  padding: 16px;
+  border-radius: 8px;
+  width: 250px;
+  text-align: center;
+  text-decoration-color: rgb(7, 186, 236);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+h2{
+    font-style: oblique;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration-color: aqua;
+}
+p{
+    
+    color:rgb(243, 32, 123);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+button {
+  background-color: #ee6c99;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  margin-top: 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+button:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}

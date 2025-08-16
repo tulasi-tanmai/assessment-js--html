@@ -1,0 +1,23 @@
+
+<div class="card detail-card">
+  <h2>Course Details</h2>
+
+  <div *ngIf="course; else noSelection">
+    <label>Title</label>
+    <input [(ngModel)]="course.title" placeholder="Course title" />
+
+    <label>Description</label>
+    <textarea [(ngModel)]="course.description"></textarea>
+
+    <div class="info">
+      <div><strong>Duration:</strong> {{ course.duration }}</div>
+      <div><strong>Price:</strong> ₹{{ course.price }}</div>
+    </div>
+
+    <p class="live-preview">Live Preview: <em>{{ course.title }}</em></p>
+  </div>
+
+  <ng-template #noSelection>
+    <p class="no-selection">Select a course from the left to view and edit details.</p>
+  </ng-template>
+</div>

@@ -1,0 +1,16 @@
+
+<div class="card">
+  <h2>Courses</h2>
+  <ul class="course-list">
+    <li *ngFor="let c of courses" class="course-item">
+      <div class="meta">
+        <strong>{{ c.title }}</strong>
+        <span class="duration">{{ c.duration }}</span>
+      </div>
+      <p class="desc">{{ c.description }}</p>
+      <div class="actions">
+        <button (click)="viewDetails(c)">View Details</button>
+      </div>
+    </li>
+  </ul>
+</div>

@@ -1,0 +1,10 @@
+<p>parent works!</p>
+<app-child
+
+[childMessage]="'Hi child..!!'"
+ (messageEvent)="receiveMessage($event)">
+</app-child>
+    <!-- Event binding : receiving value from child -->
+
+
+<p> message from child {{ message }}</p>

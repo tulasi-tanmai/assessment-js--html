@@ -1,0 +1,7 @@
+.detail-card { background:#fff; border-radius:8px; padding:14px; box-shadow:0 2px 10px rgba(0,0,0,0.05); }
+label { display:block; margin-top:8px; font-weight:600; }
+input, textarea { width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #ddd; font-family:inherit; }
+textarea { min-height:80px; resize: vertical; }
+.info { display:flex; justify-content:space-between; margin-top:10px; }
+.live-preview { margin-top:12px; color:#4a4a4a; }
+.no-selection { color:#777; }

@@ -1,0 +1,27 @@
+<p> Angular pipes-Playground in Action!</p>
+
+<!--Date pipes-->
+<p>Todays date is: {{todaysDate | date:'fullDate'}}</p>
+
+<!--Currency Pipes-->
+<p>Product Price: {{ productPrice | currency:'USD':'symbol':'1.2-2'}}</p>
+
+<!--uppercase-->
+<p>{{welcomeMessage | uppercase }}</p>
+
+<p>{{welcomeMessage | lowercase}}</p>
+
+<!--decimal pipe-->
+<p>Rating : {{productRating | number:'1.2-2'}}</p>
+<!--percent pipe-->
+<p>Discount: {{ discount | percent}}</p>
+<!--slice pipe-->
+<p>First 4 letters of the product name: {{productName | slice:0:4}}</p>
+
+<div>
+<div class="hello" >
+<!--note on pure and impure pipes-->
+<p><strong>pure pipes:only run when input changes</strong></p>
+<p><strong>impure pipes:run on every chamges detection cycle</strong></p>
+</div>
+</div>

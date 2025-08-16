@@ -1,0 +1,9 @@
+
+<div class="product-details-card" *ngIf="product">
+  
+  <h2>{{ product.name }}</h2>
+  <p class="price">₹{{ product.price }}</p>
+
+  <textarea [(ngModel)]="feedbackText" placeholder="Write your feedback here"></textarea>
+  <button (click)="sendFeedback()">Submit Feedback</button>
+</div>
